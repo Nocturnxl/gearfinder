@@ -1,0 +1,30 @@
+name: Bug report
+description: Report an incorrect item, filter or extension behaviour.
+body:
+  - type: markdown
+    attributes:
+      value: "Leave out private builds, full trade URLs, account details, cookies and exports."
+  - type: textarea
+    id: field0
+    attributes:
+      label: "Gearfinder version, Chrome version and OS"
+    validations:
+      required: true
+  - type: textarea
+    id: field1
+    attributes:
+      label: "Source game, target, league and preset"
+    validations:
+      required: true
+  - type: textarea
+    id: field2
+    attributes:
+      label: "Steps to reproduce with a public or synthetic example"
+    validations:
+      required: true
+  - type: textarea
+    id: field3
+    attributes:
+      label: "Expected behaviour and actual result"
+    validations:
+      required: true

@@ -10,7 +10,11 @@ const dist = path.resolve("dist");
 const ctx = await chromium.launchPersistentContext("", {
   channel: "chromium",
   headless: true,
-  args: ["--disable-extensions-except=" + dist, "--load-extension=" + dist],
+  args: [
+    "--disable-extensions-except=" + dist,
+    "--load-extension=" + dist,
+    "--host-resolver-rules=MAP * ~NOTFOUND",
+  ],
   viewport: { width: 940, height: 760 },
 });
 const [page] = ctx.pages();
@@ -44,10 +48,6 @@ await ctx.route("**/*", (r) => {
       contentType: "text/html",
       body: html(url.pathname.slice(1)),
     });
-  if (["www.pathofexile.com", "pathofexile2.com"].includes(url.hostname)) {
-    opened.push(url.href);
-    return r.fulfill({ contentType: "text/html", body: "intercepted" });
-  }
   unexpected.push(url.origin);
   return r.abort();
 });
@@ -69,10 +69,14 @@ async function wait(text) {
 async function hit(k) {
   await page.keyboard.press(k);
 }
-async function launch(g) {
+async function launch(g, worker) {
   const before = opened.length;
+  const pending = ctx.waitForEvent("page", { timeout: 8000 });
   await hit("Enter");
-  for (let i = 0; i < 80 && opened.length === before; i++) await pause(50);
+  const child = await pending;
+  await child.waitForURL("about:blank", { timeout: 5000 });
+  opened.push(...(await worker.evaluate(() => globalThis.testOpens.splice(0))));
+  assert.equal(ctx.pages().length, 2);
   assert.equal(
     opened.length,
     before + 1,
@@ -91,7 +95,7 @@ async function launch(g) {
     q.stats[0].filters.map((f) => f.value.min),
     g === "poe1" ? [88, 22, 44, 31] : [97, 28, 27, 36],
   );
-  await ctx.pages().at(-1).close();
+  await child.close();
   await page.bringToFront();
 }
 try {
@@ -99,6 +103,25 @@ try {
     ctx.serviceWorkers()[0] ||
     (await ctx.waitForEvent("serviceworker", { timeout: 8000 }));
   console.log(await worker.evaluate(() => navigator.userAgent));
+  // tabs.create can navigate before Playwright attaches a page route on Linux.
+  // Intercept the destination at the call boundary in this disposable profile.
+  await worker.evaluate(() => {
+    globalThis.testOpens = [];
+    const create = chrome.tabs.create.bind(chrome.tabs);
+    chrome.tabs.create = ({ url, ...settings }) => {
+      if (
+        !settings.active ||
+        settings.openerTabId !== undefined ||
+        !Number.isInteger(settings.windowId)
+      )
+        throw new Error("Unexpected tab settings");
+      globalThis.testOpens.push(url);
+      return create({
+        ...settings,
+        url: "about:blank",
+      });
+    };
+  });
   for (const g of ["poe1", "poe2"]) {
     await page.goto("https://pobb.in/" + g);
     const ring = page.locator(".ring1");
@@ -131,12 +154,12 @@ try {
     }
     assert.equal(selected, "Standard");
     await hit("Shift+Tab");
-    await launch(g);
+    await launch(g, worker);
     await ring.focus();
     await hit("Shift+F10");
     await wait("Similar • 4/");
     if (g === "poe2") await hit("ArrowDown");
-    await launch(g);
+    await launch(g, worker);
     await ring.click({ button: "right" });
     await wait("Adjust last search");
     await hit("Escape");

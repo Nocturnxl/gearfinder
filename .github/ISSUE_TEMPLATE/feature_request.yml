@@ -1,0 +1,18 @@
+name: Feature request
+description: Suggest an improvement to the trade workflow.
+body:
+  - type: markdown
+    attributes:
+      value: "Leave out private builds, full trade URLs, account details, cookies and exports."
+  - type: textarea
+    id: field0
+    attributes:
+      label: "What search are you trying to run?"
+    validations:
+      required: true
+  - type: textarea
+    id: field1
+    attributes:
+      label: "How would this change your workflow?"
+    validations:
+      required: true

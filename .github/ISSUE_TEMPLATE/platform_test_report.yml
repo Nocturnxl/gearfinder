@@ -1,0 +1,30 @@
+name: Platform test report
+description: Share setup and search results for your operating system.
+body:
+  - type: markdown
+    attributes:
+      value: "Leave out private builds, full trade URLs, account details, cookies and exports."
+  - type: textarea
+    id: field0
+    attributes:
+      label: "Operating system, Chrome and Node.js versions"
+    validations:
+      required: true
+  - type: textarea
+    id: field1
+    attributes:
+      label: "Release and setup steps"
+    validations:
+      required: true
+  - type: textarea
+    id: field2
+    attributes:
+      label: "Which game, item and search did you try?"
+    validations:
+      required: true
+  - type: textarea
+    id: field3
+    attributes:
+      label: "What worked and what failed?"
+    validations:
+      required: true

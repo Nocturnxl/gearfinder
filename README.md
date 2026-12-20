@@ -110,6 +110,11 @@ Change both leagues and the default preset under **Extension options**. The offi
 
 ## Technical overview
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/branding/architecture-dark.svg">
+  <img src="assets/branding/architecture-light.svg" alt="The build stays in the tab. The selected item goes to a local worker. Only a confirmed search opens the official site." width="100%">
+</picture>
+
 Gearfinder is a Manifest V3 extension built with TypeScript. An isolated script reads the export already on the page. A service worker resolves the selected item against local data and builds a compressed search URL for the chosen game.
 
 ### Privacy and data handling
@@ -122,7 +127,7 @@ Gearfinder is a Manifest V3 extension built with TypeScript. An isolated script 
 | **Can it see listings?** | No. The content script runs only on pobb.in. |
 | **Account or telemetry?** | Neither. Gearfinder has no server. |
 
-Read the [privacy notice](PRIVACY.md) for setup downloads and details.
+Read the [privacy notice](PRIVACY.md) for setup downloads and details. The [architecture guide](docs/architecture.md) follows an item from the selected slot to the trade URL.
 
 ## Documentation
 

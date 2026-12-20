@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 285" role="img" aria-labelledby="title desc">
+<title id="title">How Gearfinder opens a trade search</title>
+<desc id="desc">The build stays in the tab. One item goes to a local extension worker. On confirmation, only the chosen search filters and league go to the official site.</desc>
+<rect width="1000" height="285" rx="14" fill="#f4f9f8"/>
+<g font-family="system-ui, sans-serif" font-size="16" fill="#38535a">
+<rect x="18" y="18" width="624" height="249" rx="12" fill="none" stroke="#b4d2cb" stroke-dasharray="5 4"/>
+<g fill="#057561" font-weight="700" font-size="13" letter-spacing="2"><text x="42" y="49">ON YOUR COMPUTER</text><text x="759" y="49">OFFICIAL WEBSITE</text></g>
+<rect x="40" y="76" width="225" height="145" rx="10" fill="#ffffff" stroke="#b4d2cb"/>
+<text x="60" y="118" font-size="21" font-weight="650" fill="#142e32">Build tab</text><text x="60" y="157">Read the selected set</text><text x="60" y="181">and equipped slot</text>
+<rect x="378" y="76" width="242" height="145" rx="10" fill="#ffffff" stroke="#b4d2cb"/>
+<text x="398" y="118" font-size="21" font-weight="650" fill="#142e32">Extension worker</text><text x="398" y="157">Match the item against</text><text x="398" y="181">the local game catalog</text>
+<rect x="736" y="76" width="244" height="145" rx="10" fill="#ffffff" stroke="#b4d2cb"/>
+<text x="756" y="118" font-size="21" font-weight="650" fill="#142e32">Trade tab</text><text x="756" y="157">Review the search</text><text x="756" y="181">on PoE or PoE2 Trade</text>
+<g stroke="#057561" stroke-width="2.4" fill="none"><path d="M278 150H364m-8 -7 8 7 -8 7M632 150H723m-8 -7 8 7 -8 7"/></g>
+<g text-anchor="middle" fill="#057561" font-size="14" font-weight="600"><text x="320" y="131">One item</text><text x="681" y="117">League</text><text x="681" y="135">and filters</text></g>
+<g font-size="14"><text x="42" y="248">The full build stays in the tab.</text><text x="756" y="248">Opens on your command.</text></g>
+</g></svg>
