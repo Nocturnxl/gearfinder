@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Gearfinder • Preferences</title>
+    <link rel="stylesheet" href="options.css" />
+  </head>
+  <body>
+    <main>
+      <header>
+        <img width="68" height="68" src="icons/128.png" alt="" />
+        <h1>Gearfinder</h1>
+      </header>
+      <p>
+        Right-click equipped gear on a pobb.in build. Choose a game each time.
+        Shift + right-click keeps the browser menu. For keyboard access, focus
+        gear and press Shift + F10.
+      </p>
+      <form>
+        <h2>Search preferences</h2>
+        <div id="fields"></div>
+        <label
+          >Default filters
+          <select id="preset">
+            <option>Similar</option>
+            <option>Strict</option>
+          </select></label
+        >
+        <p>
+          Similar selects up to four priority modifiers. Strict keeps all
+          verified rolls. Use Edit filters on a build to customize a single
+          search.
+        </p>
+        <button type="submit">Save changes</button>
+        <button type="button" id="reset">Reset</button>
+        <output aria-live="polite"></output>
+      </form>
+      <h2>About Gearfinder</h2>
+      <p id="privacy"></p>
+      <p>
+        Only league choices and your default preset are saved locally. No
+        analytics. English items and PC trade only. This extension
+        uses data from Path of Building Community and Grinding Gear Games.
+        Catalog redistribution rights are unconfirmed.
+      </p>
+      <p>
+        This product isn't affiliated with or endorsed by Grinding Gear Games in
+        any way.
+      </p>
+    </main>
+    <script src="options.js"></script>
+  </body>
+</html>

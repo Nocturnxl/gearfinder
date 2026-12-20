@@ -1,0 +1,12 @@
+node_modules/
+inputs/
+.build/
+dist/
+release/
+*.log
+
+catalog/
+.env*
+*.zip
+.DS_Store
+Thumbs.db

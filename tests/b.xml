@@ -1,0 +1,397 @@
+<PathOfBuilding2><Items useSecondWeaponSet="false" activeItemSet="1" showStatDifferences="true">
+		<Item id="1">Rarity: UNIQUE
+Heart of the Well
+Diamond
+Item Level: 81
+LevelReq: 0
+Limited to: 1
+Implicits: 0
+{desecrated}Gain 14% of Damage as Extra Cold Damage
+{desecrated}+1% to Maximum Cold Resistance
+{desecrated}+1% to Maximum Lightning Resistance
+{desecrated}Gain 7% of Damage as Extra Chaos Damage<ModRange range="0.5" id="1" />
+			<ModRange range="0.5" id="2" />
+			<ModRange range="0.5" id="3" />
+			<ModRange range="0.5" id="4" />
+		</Item>
+		<Item id="2">Rarity: RARE
+Foe Scar
+Emerald
+Item Level: 76
+LevelReq: 0
+Implicits: 0
+4% increased Attack Speed
+15% increased Attack Damage
+20% increased Damage with Hits against Rare and Unique Enemies
+17% increased Freeze Buildup with Quarterstaves<ModRange range="0.5" id="1" />
+			<ModRange range="0.5" id="2" />
+			<ModRange range="0.5" id="3" />
+			<ModRange range="0.5" id="4" />
+		</Item>
+		<Item id="3">Rarity: RARE
+Damnation Eye
+Emerald
+Item Level: 80
+LevelReq: 0
+Implicits: 0
+7% increased Projectile Damage
+6% increased amount of Mana Leeched
+15% increased Crossbow Reload Speed
+{desecrated}12% increased Lightning Damage<ModRange range="0.5" id="1" />
+			<ModRange range="0.5" id="2" />
+			<ModRange range="0.5" id="3" />
+			<ModRange range="0.5" id="4" />
+		</Item>
+		<Item id="4">Rarity: UNIQUE
+The Fall of the Axe
+Silver Charm
+Item Level: 47
+Quality: 0
+LevelReq: 10
+Implicits: 1
+Used when you are affected by a Slow
+Grants Onslaught during effect</Item>
+		<Item id="5">Rarity: RARE
+Woe Skin
+Slipstrike Vest
+Evasion: 2020
+Item Level: 74
+Quality: 20
+Sockets: S S
+Rune: Greater Desert Rune
+Rune: Greater Iron Rune
+LevelReq: 70
+Implicits: 4
+{enchant}{rune}18% increased Armour, Evasion and Energy Shield
+{enchant}{rune}+14% to Fire Resistance
+{enchant}{rune}Bonded: +20 to maximum Life
+{enchant}{rune}Bonded: +20 to maximum Mana
++248 to Evasion Rating
+111% increased Evasion Rating
++33 to Dexterity
++32% to Fire Resistance
+{desecrated}Prevent +4% of Damage from Deflected Hits<ModRange range="0.5" id="1" />
+			<ModRange range="0.5" id="2" />
+			<ModRange range="0.5" id="3" />
+			<ModRange range="0.5" id="4" />
+			<ModRange range="0.5" id="5" />
+			<ModRange range="0.5" id="6" />
+			<ModRange range="0.5" id="7" />
+			<ModRange range="0.5" id="8" />
+			<ModRange range="0.5" id="9" />
+		</Item>
+		<Item id="6">Rarity: MAGIC
+Concentrated Ultimate Mana Flask of the Surgeon
+Item Level: 80
+Quality: 22
+LevelReq: 60
+Implicits: 0
+70% increased Amount Recovered
+33% Chance to gain a Charge when you kill an enemy<ModRange range="0.5" id="1" />
+		</Item>
+		<Item id="7">Rarity: UNIQUE
+Constricting Command
+Viper Cap
+Evasion: 163
+Item Level: 82
+Quality: 20
+Sockets: S
+Rune: Greater Glacial Rune
+LevelReq: 38
+Implicits: 3
+{enchant}{rune}+14% to Cold Resistance
+{enchant}{rune}Bonded: +10 to maximum Life
+{enchant}{rune}Bonded: +10 to maximum Mana
++107 to maximum Life
++13 to all Attributes
+9.8 Life Regeneration per second
+Require 4 fewer enemies to be Surrounded<ModRange range="0.5" id="1" />
+			<ModRange range="0.5" id="2" />
+			<ModRange range="0.5" id="3" />
+			<ModRange range="0.5" id="4" />
+			<ModRange range="0.5" id="5" />
+			<ModRange range="0.5" id="6" />
+			<ModRange range="0.5" id="7" />
+		</Item>
+		<Item id="8">Rarity: RARE
+Victory Whorl
+Ruby Ring
+Item Level: 79
+LevelReq: 8
+Implicits: 1
++26% to Fire Resistance
+Adds 1 to 37 Lightning damage to Attacks
++108 to maximum Life
++32% to Fire Resistance
++31% to Cold Resistance
++40% to Lightning Resistance<ModRange range="0.5" id="1" />
+			<ModRange range="0.5" id="2" />
+			<ModRange range="0.5" id="3" />
+			<ModRange range="0.5" id="4" />
+			<ModRange range="0.5" id="5" />
+			<ModRange range="0.5" id="6" />
+		</Item>
+		<Item id="9">Rarity: RARE
+Soul Knuckle
+Emerald Ring
+Item Level: 81
+LevelReq: 26
+Implicits: 1
++139 to Accuracy Rating
+Adds 19 to 30 Physical Damage to Attacks
+Adds 1 to 66 Lightning damage to Attacks
+27% increased Lightning Damage
++16% to all Elemental Resistances
++35% to Lightning Resistance
+{desecrated}+13% to Lightning and Chaos Resistances<ModRange range="0.5" id="1" />
+			<ModRange range="0.5" id="2" />
+			<ModRange range="0.5" id="3" />
+			<ModRange range="0.5" id="4" />
+			<ModRange range="0.5" id="5" />
+			<ModRange range="0.5" id="6" />
+			<ModRange range="0.5" id="7" />
+		</Item>
+		<Item id="10">Rarity: UNIQUE
+Atziri's Step
+Cinched Boots
+Evasion: 373
+Item Level: 83
+Quality: 20
+Sockets: S
+Rune: Greater Glacial Rune
+LevelReq: 65
+Implicits: 3
+{enchant}{rune}+14% to Cold Resistance
+{enchant}{rune}Bonded: +10 to maximum Life
+{enchant}{rune}Bonded: +10 to maximum Mana
+30% increased Movement Speed
+87% increased Evasion Rating
++97 to maximum Life
+Gain Deflection Rating equal to 52% of Evasion Rating
+-8% to amount of Damage Prevented by Deflection
+Cannot be Light Stunned by Deflected Hits<ModRange range="0.5" id="1" />
+			<ModRange range="0.5" id="2" />
+			<ModRange range="0.5" id="3" />
+			<ModRange range="0.5" id="4" />
+			<ModRange range="0.5" id="5" />
+			<ModRange range="0.5" id="6" />
+			<ModRange range="0.5" id="7" />
+			<ModRange range="0.5" id="8" />
+		</Item>
+		<Item id="11">Rarity: UNIQUE
+Ingenuity
+Utility Belt
+Charm Slots: 3
+Item Level: 80
+LevelReq: 55
+Implicits: 2
+Has 3 Charm Slots
+20% of Flask Recovery applied Instantly
+6% reduced Charm Charges gained
+5% reduced Charm Charges used
+29% increased bonuses gained from left Equipped Ring
+24% increased bonuses gained from right Equipped Ring<ModRange range="0.5" id="1" />
+			<ModRange range="0.5" id="2" />
+			<ModRange range="0.5" id="3" />
+			<ModRange range="0.5" id="4" />
+			<ModRange range="0.5" id="5" />
+			<ModRange range="0.5" id="6" />
+		</Item>
+		<Item id="12">Rarity: MAGIC
+Bubbling Ultimate Life Flask of the Brewer
+Item Level: 80
+Quality: 24
+LevelReq: 60
+Implicits: 0
+29% of Recovery applied Instantly
+27% reduced Charges per use<ModRange range="0.5" id="1" />
+			<ModRange range="0.5" id="2" />
+		</Item>
+		<Item id="13">Rarity: MAGIC
+Blooming Thawing Charm of the Continuous
+Item Level: 33
+Quality: 0
+LevelReq: 12
+Implicits: 1
+Used when you become Frozen
+Recover 75 Life when Used
+36% increased Charges gained<ModRange range="0.5" id="4" />
+		</Item>
+		<Item id="14">Rarity: UNIQUE
+Fireflower
+Solar Amulet
+Item Level: 80
+LevelReq: 52
+Implicits: 1
++10 to Spirit
+14% increased Rarity of Items found
+35% increased Mana Regeneration Rate
+Take 100 Fire Damage when you Ignite an Enemy
++4 to Level of all Fire Skills<ModRange range="0.5" id="1" />
+			<ModRange range="0.5" id="2" />
+			<ModRange range="0.5" id="3" />
+			<ModRange range="0.5" id="4" />
+			<ModRange range="0.5" id="5" />
+		</Item>
+		<Item id="15">Rarity: RARE
+Behemoth Nails
+Commander Gauntlets
+Armour: 89
+Evasion: 80
+Item Level: 79
+Quality: 20
+Sockets: S S
+Rune: The Greatwolf's Rune of Claws
+Rune: Greater Glacial Rune
+LevelReq: 70
+Implicits: 5
+{enchant}{rune}Adds 5 to 12 Physical Damage to Attacks
+{enchant}{rune}+14% to Cold Resistance
+{enchant}{rune}Bonded: +10 to maximum Life
+{enchant}{rune}Bonded: +10 to maximum Mana
+{enchant}{rune}Bonded: Fissure Skills have +2 to Limit
+Adds 19 to 28 Fire damage to Attacks
++87 to maximum Life
+22% increased Critical Damage Bonus
++37% to Cold Resistance
++29% to Lightning Resistance
+{desecrated}Adds 1 to 40 Lightning damage to Attacks<ModRange range="0.5" id="1" />
+			<ModRange range="0.5" id="2" />
+			<ModRange range="0.5" id="3" />
+			<ModRange range="0.5" id="4" />
+			<ModRange range="0.5" id="5" />
+			<ModRange range="0.5" id="6" />
+			<ModRange range="0.5" id="7" />
+			<ModRange range="0.5" id="8" />
+			<ModRange range="0.5" id="9" />
+			<ModRange range="0.5" id="10" />
+			<ModRange range="0.5" id="11" />
+		</Item>
+		<Item id="16">Rarity: RARE
+Hate Core
+Cannonade Crossbow
+Item Level: 83
+Quality: 20
+Sockets: S S
+Rune: Thane Leld's Rune of Spring
+Rune: Thane Myrk's Rune of Summer
+LevelReq: 59
+Implicits: 5
+{enchant}{rune}Adds 23 to 34 Fire Damage
+{enchant}{rune}Adds 1 to 60 Lightning Damage
+{enchant}{rune}Bonded: +2% to Maximum Fire Resistance
+{enchant}{rune}Bonded: +2% to Maximum Lightning Resistance
+Grenade Skills Fire an additional Projectile
+Adds 96 to 129 Fire Damage
+Adds 4 to 352 Lightning Damage
+17% increased Attack Speed
++5 to Level of all Attack Skills
++32 to Strength
+{desecrated}Adds 33 to 39 Physical Damage<ModRange range="0.5" id="1" />
+			<ModRange range="0.5" id="2" />
+			<ModRange range="0.5" id="3" />
+			<ModRange range="0.5" id="4" />
+			<ModRange range="0.5" id="5" />
+			<ModRange range="0.5" id="6" />
+			<ModRange range="0.5" id="7" />
+			<ModRange range="0.5" id="8" />
+			<ModRange range="0.5" id="9" />
+			<ModRange range="0.5" id="10" />
+			<ModRange range="0.5" id="11" />
+		</Item>
+		<Item id="17">Rarity: UNIQUE
+Rite of Passage
+Golden Charm
+Item Level: 81
+Quality: 0
+LevelReq: 50
+Implicits: 1
+Used when you kill a Rare or Unique enemy
+Possessed by Spirit Of The Serpent for 17 seconds on use</Item>
+		<Item id="18">Rarity: RARE
+Chimeric Rosary
+Amber Amulet
+Item Level: 79
+LevelReq: 8
+Implicits: 1
++15 to Strength
+46% increased Evasion Rating
++127 to maximum Life
++45 to Spirit
++17 to Intelligence
++32% to Lightning Resistance
++22% to Chaos Resistance<ModRange range="0.5" id="1" />
+			<ModRange range="0.5" id="2" />
+			<ModRange range="0.5" id="3" />
+			<ModRange range="0.5" id="4" />
+			<ModRange range="0.5" id="5" />
+			<ModRange range="0.5" id="6" />
+			<ModRange range="0.5" id="7" />
+		</Item>
+		<Item id="19">Rarity: UNIQUE
+Grip of Kulemak
+Abyssal Signet
+Item Level: 80
+LevelReq: 0
+Implicits: 1
+Inflict Abyssal Wasting on Hit
+Gain 12% of Damage as Extra Fire Damage
+Gain 12% of Damage as Extra Lightning Damage
+17% increased Critical Damage Bonus
+22% reduced Presence Area of Effect
+21% reduced Light Radius
+Projectiles have 12% chance to Chain an additional time from terrain<ModRange range="0.5" id="2" />
+			<ModRange range="0.5" id="3" />
+			<ModRange range="0.5" id="4" />
+			<ModRange range="0.5" id="5" />
+			<ModRange range="0.5" id="6" />
+			<ModRange range="0.5" id="7" />
+		</Item>
+		<Item id="20">Rarity: UNIQUE
+Valako's Vice
+Plate Gauntlets
+Armour: 101
+Evasion: 92
+League: Dawn of the Hunt
+Quality: 20
+LevelReq: 45
+Implicits: 0
+{range:0.5}(50-100)% increased Armour and Evasion
+{range:0.817}(5-10)% increased Attack Speed
+{range:0.5}+(20-30) to Strength
+{range:0.5}+(20-30) to Dexterity
+{range:0.5}+(30-50)% to Lightning Resistance
+100% of Fire damage Converted to Lightning damage<ModRange range="0.5" id="1" />
+			<ModRange range="0.817" id="2" />
+			<ModRange range="0.5" id="3" />
+			<ModRange range="0.5" id="4" />
+			<ModRange range="0.5" id="5" />
+			<ModRange range="0.5" id="6" />
+		</Item>
+		<ItemSet id="1" useSecondWeaponSet="false">
+			<Slot name="Arm 1" itemPbURL="" itemId="0" />
+			<Slot name="Leg 2" itemPbURL="" itemId="0" />
+			<Slot name="Weapon 1 Swap" itemPbURL="" itemId="0" />
+			<Slot name="Flask 2" itemPbURL="" itemId="6" />
+			<Slot name="Charm 2" itemPbURL="" itemId="4" />
+			<Slot name="Belt" itemPbURL="" itemId="11" />
+			<Slot name="Charm 3" itemPbURL="" itemId="13" />
+			<Slot name="Weapon 2 Swap" itemPbURL="" itemId="0" />
+			<Slot name="Ring 3" itemPbURL="" itemId="0" />
+			<Slot name="Body Armour" itemPbURL="" itemId="5" />
+			<Slot name="Charm 1" itemPbURL="" itemId="17" />
+			<Slot name="Gloves" itemPbURL="" itemId="15" />
+			<Slot name="Arm 2" itemPbURL="" itemId="0" />
+			<Slot name="Ring 1" itemPbURL="" itemId="8" />
+			<Slot name="Weapon 1" itemPbURL="" itemId="16" />
+			<Slot name="Leg 1" itemPbURL="" itemId="0" />
+			<Slot name="Amulet" itemPbURL="" itemId="18" />
+			<Slot name="Helmet" itemPbURL="" itemId="7" />
+			<Slot name="Weapon 2" itemPbURL="" itemId="0" />
+			<Slot name="Flask 1" itemPbURL="" itemId="12" />
+			<Slot name="Boots" itemPbURL="" itemId="10" />
+			<Slot name="Ring 2" itemPbURL="" itemId="9" />
+			</ItemSet>
+		<TradeSearchWeights />
+	</Items>
+	</PathOfBuilding2>

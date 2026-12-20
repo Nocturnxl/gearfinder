@@ -1,0 +1,33 @@
+{
+  "name": "gearfinder",
+  "version": "1.0.0",
+  "description": "Search official PoE and PoE2 trade from equipped gear on pobb.in.",
+  "scripts": {
+    "fetch": "node tools/fetch.mjs",
+    "catalog": "node tools/catalog.mjs",
+    "build": "node tools/build.mjs",
+    "lint": "eslint src",
+    "typecheck": "tsc --noEmit",
+    "test": "npm run build && node --test tests/*.test.mjs",
+    "browser": "node tests/browser.mjs",
+    "check": "npm run typecheck && npm run lint && npm test && npm run browser",
+    "setup": "npm run fetch && npm run catalog && npm run build",
+    "package:setup": "node tools/package-setup.mjs",
+    "screenshots": "node tools/screenshots.mjs"
+  },
+  "type": "module",
+  "devDependencies": {
+    "@types/chrome": "0.3.10",
+    "esbuild": "0.28.2",
+    "eslint": "9.39.5",
+    "fflate": "0.8.4",
+    "happy-dom": "21.0.4",
+    "playwright": "1.66.1",
+    "pngjs": "7.0.0",
+    "prettier": "3.10.3",
+    "typescript": "5.9.3",
+    "typescript-eslint": "8.76.0"
+  },
+  "private": true,
+  "license": "UNLICENSED"
+}

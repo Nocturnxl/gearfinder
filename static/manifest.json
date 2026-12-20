@@ -1,0 +1,24 @@
+{
+  "manifest_version": 3,
+  "name": "Gearfinder for pobb.in",
+  "description": "Right-click equipped items on pobb.in to prepare a Path of Exile or Path of Exile 2 trade search.",
+  "version": "1.0.0",
+  "permissions": ["storage"],
+  "background": { "service_worker": "worker.js", "type": "module" },
+  "content_scripts": [
+    {
+      "matches": ["https://pobb.in/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle",
+      "all_frames": false,
+      "world": "ISOLATED"
+    }
+  ],
+  "options_ui": { "page": "options.html", "open_in_tab": true },
+  "icons": {
+    "16": "icons/16.png",
+    "32": "icons/32.png",
+    "48": "icons/48.png",
+    "128": "icons/128.png"
+  }
+}

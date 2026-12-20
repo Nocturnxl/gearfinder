@@ -1,0 +1,70 @@
+:root {
+  color-scheme: dark;
+  font: 16px/1.55 system-ui;
+  background: #121519;
+  color: #f3f4f5;
+}
+body {
+  margin: 0;
+}
+main {
+  max-width: 590px;
+  margin: auto;
+  padding: 6vh 24px;
+}
+header,
+label,
+.league {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+h1 {
+  font-size: 30px;
+}
+h2 {
+  font-size: 19px;
+  margin: 22px 0 14px;
+}
+form {
+  background: #1d2228;
+  border: 1px solid #38414b;
+  border-radius: 16px;
+  padding: 0 24px 22px;
+  margin: 26px 0;
+}
+label {
+  justify-content: space-between;
+  margin: 12px 0;
+}
+p {
+  color: #c1c8d1;
+  font-size: 15px;
+}
+select,
+input,
+button {
+  padding: 9px 12px;
+  color: inherit;
+  background: #2a3139;
+  border: 1px solid #536172;
+  border-radius: 7px;
+  font: inherit;
+}
+button {
+  cursor: pointer;
+}
+button[type="submit"] {
+  background: #96e5c2;
+  color: #11261d;
+  font-weight: 650;
+}
+output {
+  display: block;
+  margin-top: 10px;
+  color: #99edc9;
+}
+:focus-visible {
+  outline: 3px solid #eec17a;
+}

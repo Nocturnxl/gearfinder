@@ -1,0 +1,21 @@
+GEARFINDER  /  CHROME SETUP
+
+1. Extract this entire ZIP into a permanent folder. Keep the files together.
+2. Install Node.js 24 or later from https://nodejs.org/ if needed.
+3. Open a terminal in the extracted folder containing setup.mjs.
+   On Windows, right-click the folder and choose Open in Terminal.
+4. Run this command
+
+   node setup.mjs
+
+   Setup downloads fixed files from the Path of Building Community repositories
+   on GitHub, checks each SHA-256 and builds both catalogs on this computer.
+   No npm packages are needed. Wait for the Ready message.
+5. In Chrome, open chrome://extensions and turn on Developer mode.
+   Click Load unpacked and select the Extension folder shown by setup.
+6. Refresh the pobb.in build and right-click an equipped item.
+
+Keep Extension in place. An unpacked extension does not update automatically.
+The generated catalogs are for local use. Do not share a completed install.
+
+https://github.com/Nocturnxl/gearfinder/blob/main/docs/installation.md
