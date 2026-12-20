@@ -78,14 +78,12 @@ async function launch(g) {
     before + 1,
     JSON.stringify((await tree()).slice(-10)),
   );
-  assert(
-    opened
-      .at(-1)
-      .includes(
-        g === "poe1"
-          ? "www.pathofexile.com/trade/search/Standard/"
-          : "pathofexile2.com/trade/search/poe2/Standard/",
-      ),
+  const { origin, pathname } = new URL(opened.at(-1));
+  assert.equal(
+    origin + pathname.slice(0, pathname.lastIndexOf("/") + 1),
+    g === "poe1"
+      ? "https://www.pathofexile.com/trade/search/Standard/"
+      : "https://pathofexile2.com/trade/search/poe2/Standard/",
   );
   const q = unpack(opened.at(-1));
   assert.equal(q.type, g === "poe1" ? "Amethyst Ring" : "Ruby Ring");
@@ -120,7 +118,18 @@ try {
     await hit("Enter");
     await wait("Trade league");
     await page.screenshot({ path: ".build/review.png" });
-    await hit("s");
+    // Read the browser's selected option. Native select type-ahead varies by platform.
+    await hit("Home");
+    let selected;
+    for (let i = 0; i < 12; i++) {
+      const { nodes } = await cdp.send("Accessibility.getFullAXTree");
+      selected = nodes.find(
+        (n) => n.role.value === "combobox" && n.name?.value === "Trade league",
+      )?.value?.value;
+      if (selected === "Standard") break;
+      await hit("ArrowDown");
+    }
+    assert.equal(selected, "Standard");
     await hit("Shift+Tab");
     await launch(g);
     await ring.focus();
